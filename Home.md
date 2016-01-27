@@ -1,4 +1,4 @@
-![relative image path](master/pic.jpg)
+![relative image path](pic.jpg)
 
 ## Welcome to the GitTraining wiki!
 
