@@ -452,8 +452,8 @@ cc.eventManager.addListener({
 
 Hier ist nochmal ein komplettes Beispiel zum selber probieren:
 
-```js
-``` ↑ ./downloads/examples/beispiel_event.html
+``↑js
+``↑ ./downloads/examples/beispiel_event.html
 
 
 
