@@ -1,3 +1,5 @@
+![relative image path](pic.jpg)
+
 ## Welcome to the GitTraining wiki!
 
 ```python
