@@ -2,6 +2,8 @@
 
 ## Welcome to the GitTraining wiki!
 
+[other page](./wiki/Hilo)
+
 ```python
 ## und?
 
