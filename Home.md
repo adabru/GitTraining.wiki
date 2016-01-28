@@ -2,7 +2,7 @@
 
 ## Welcome to the GitTraining wiki!
 
-[other page](./wiki/Hilo)
+[other page](./Hilo)
 
 ```python
 ## und?
